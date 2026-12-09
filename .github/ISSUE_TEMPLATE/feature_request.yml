@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest an idea for this project
+title: "[Feature]: "
+labels: ["enhancement"]
+assignees: ''
+body:
+- type: markdown
+  attributes:
+    value: Thanks for taking the time to fill out this feature request!
+- type: textarea
+  id: problem
+  attributes:
+    label: Problem Description
+    description: A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+    placeholder: Tell us what problem you're trying to solve
+  validations:
+    required: true
+- type: textarea
+  id: solution
+  attributes:
+    label: Proposed Solution
+    description: A clear and concise description of what you want to happen.
+    placeholder: Describe your proposed solution
+  validations:
+    required: true
+- type: textarea
+  id: alternatives
+  attributes:
+    label: Alternatives Considered
+    description: A clear and concise description of any alternative solutions or features you've considered.
+- type: textarea
+  id: additional-info
+  attributes:
+    label: Additional info
+    description: Any other relevant information here.
