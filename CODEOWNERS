@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py @2295417368bao-lgtm
+/src/backend/database.py @2295417368bao-lgtm
+/src/backend/routers/auth.py @2295417368bao-lgtm
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @2295417368bao-lgtm
